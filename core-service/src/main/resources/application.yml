@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: core-service
+  config:
+    import: optional:classpath:application-local.yml
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+server:
+  port: 8081
